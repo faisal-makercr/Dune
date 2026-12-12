@@ -1,0 +1,48 @@
+@font-face {
+    font-family: 'Dune_Rise';
+    src: url(dune_rise/Dune_Rise.ttf) format('truetype');
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+    box-sizing: border-box;
+}
+
+.container {
+    width: 100%;
+    height: 100vh; 
+    overflow-y: scroll;
+    scroll-snap-type: y mandatory;
+}
+.slides {
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-items: center;
+    gap: 50px;
+    scroll-snap-align: start;
+}
+.slides img{
+    width: 800px;
+}
+h1 {
+    font-family: "Dune_Rise";
+    text-align: center;
+    font-weight:100%;
+}
+.s1{
+    background: linear-gradient(454deg, #0c1f0ecc, #8a7e6e,  #D5C0A1);
+    justify-content:center;
+}
+.s2{
+    background: linear-gradient(454deg, #8a7e6e, #D5C0A1);
+    justify-content: left;
+}
+.s3{
+    background:linear-gradient(454deg, #2f2e31, #fbe0ac);
+    justify-content: right;
+}
+
