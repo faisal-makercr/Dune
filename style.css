@@ -95,3 +95,19 @@
     height: auto;
     object-fit: contain;
 }
+.info1 ul li {
+    display: inline;
+}
+.infobtns {
+    padding: 1rem;
+    border-radius: 1.5rem;
+    border-width: 0.1rem;
+    background-color: transparent;
+}
+.infobtns:hover{
+    background-color: #b99a7c9b;
+    cursor: pointer;
+}
+.infobtns:active{
+    transform: translateY(5px);
+}
