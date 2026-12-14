@@ -307,6 +307,9 @@ input:checked + label .description{
 .cardimg{
     width: 45%;
 }
+.card-title{
+    margin-bottom: 0.7rem;
+}
 .creative{
     font-family: "Dune_Rise";
     color:#E9C080;
@@ -331,4 +334,57 @@ input:checked + label .description{
         width: 100%;
         object-fit: cover;
     }
+}
+.navdiv {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    width: 100%;
+}
+.navtitlelogo{
+    margin-right: auto;
+}
+.navtitlelogo img{
+    width: 250px;
+    margin: 0;
+    display: block;
+}
+.navdiv ul{
+    display: flex;
+    align-items: center;
+    gap: 5rem;
+}
+li{
+    list-style: none;
+    display: inline-block;
+}
+li a{
+    color: #000000c1;
+    text-decoration: none;
+    font-size: 1.2rem;
+    font-weight: bold;
+    font-family: "Dune_Rise";
+    margin-right: 100px;
+}
+.quote {
+    position: absolute;
+    width: 18%;
+    color: #000;
+    border-left: 3px solid #315c43;
+    padding-left: 1rem;
+    z-index: 3;
+}
+.quote p{
+    font-size: 1rem;
+    line-height: 1.8;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+.quote-left{
+    top: 25%;
+    left: 3%;
+}
+.quote-right{
+    bottom: 25%;
+    right: 3%;
 }
