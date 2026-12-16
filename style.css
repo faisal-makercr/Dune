@@ -425,3 +425,24 @@ li a{
     bottom: 25%;
     right: 3%;
 }
+.headTitle, 
+.coreIdeahead,
+.bgm-logo{
+    opacity: 0;
+}
+.headTitle.show-heading, 
+.coreIdeahead.show-heading {
+    animation: headingMask 1s ease-out both;
+}
+.bgm-logo.show-logo{
+    animation: logoReveal 2s ease-out both;
+}
+@keyframes logoReveal{
+    0% {
+        opacity: 0;
+    }
+    100% {
+        opacity: 1;
+        filter: blur(0);
+    }
+}
