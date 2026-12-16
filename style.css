@@ -435,7 +435,7 @@ li a{
     animation: headingMask 1s ease-out both;
 }
 .bgm-logo.show-logo{
-    animation: logoReveal 2s ease-out both;
+    animation: logoReveal 3s ease-out both;
 }
 @keyframes logoReveal{
     0% {
