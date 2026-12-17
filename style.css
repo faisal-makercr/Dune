@@ -446,3 +446,10 @@ li a{
         filter: blur(0);
     }
 }
+
+.fordisclaimer {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    margin-top: 5rem;
+}
